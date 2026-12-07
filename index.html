@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lifesaver's Toolkit Pitch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: loud, fun TV shopping host in ancient Egypt, still readable as a script
+   IDEA: a papyrus scroll script, each section a painted tomb panel
+   PICTURE: a gold-and-lapis toolkit chest with copper tools and an ankh
+   COLOUR and TYPE: lapis blue, gold, copper, papyrus; Cinzel display + Nunito body
+   LAYOUT: hero band, section nav, five colour-coded panels, finale band */
+:root{color-scheme:light dark;--bg:light-dark(#f3e6c4,#1a1408);--paper:light-dark(#fbf3dc,#261d0d);--ink:light-dark(#2a1c08,#f6ead0);--soft:light-dark(#5e4a26,#d4c39c);--lapis:#1f4fa8;--gold:#e0a91c;--copper:#b5562b;--turq:#1d9a8a;--red:#b8332b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.1;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1000px;margin:0 auto}
+html{scroll-padding-top:72px}.scroll{overflow-x:auto}.scroll a{flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--lapis);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(90deg,var(--gold) 0 28px,var(--red) 28px 42px,var(--turq) 42px 70px,var(--red) 70px 84px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center;max-width:1100px;margin:0 auto}
+.hero h1{font-family:"Cinzel Decorative",Cinzel,serif;font-size:clamp(34px,6vw,58px);color:var(--gold);font-weight:900}
+.hero .sub{font-size:19px;margin:14px 0 18px;color:#e6eeff}
+.slogan{display:inline-block;background:var(--gold);color:#2a1c08;font-weight:800;padding:10px 18px;border-radius:10px;font-size:18px;box-shadow:0 4px 0 #9b7210}
+.hero svg{width:100%;height:auto;max-height:340px;display:block}
+.chest{animation:bob 3s ease-in-out infinite;transform-origin:center}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@media(max-width:700px){.hgrid{grid-template-columns:1fr}.hero svg{max-height:240px}}
+</style>
+<header class="band hero">
+  <div class="hgrid">
+    <div>
+      <h1>The Lifesaver's Toolkit</h1>
+      <p class="sub">Live from the banks of the Nile: our ancient Egypt TV sales pitch for copper surgical tools.</p>
+      <span class="slogan">"Don't let a cut cut your life short!"</span>
+    </div>
+    <svg viewBox="0 0 400 300" role="img" aria-label="A gold Egyptian toolkit chest with copper tools and an ankh">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6cd52"/><stop offset="1" stop-color="#c48a0e"/></linearGradient>
+        <linearGradient id="cu" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e08a55"/><stop offset="1" stop-color="#8f3f1c"/></linearGradient>
+      </defs>
+      <circle cx="200" cy="120" r="110" fill="#f6cd52" opacity=".18"/>
+      <g class="chest">
+        <!-- tools sticking out -->
+        <path d="M130 150 L118 62 Q122 48 132 60 L142 150Z" fill="url(#cu)"/>
+        <rect x="128" y="140" width="16" height="26" rx="3" fill="#6b3b1c"/>
+        <path d="M178 150 L176 50 L184 50 L186 150Z" fill="url(#cu)"/><circle cx="180" cy="46" r="6" fill="#e08a55"/>
+        <path d="M224 150 L214 58 L220 56 L230 150ZM236 150 L232 56 L238 58 L242 150Z" fill="url(#cu)"/>
+        <path d="M268 150 Q262 100 272 70" stroke="#e08a55" stroke-width="5" fill="none" stroke-linecap="round"/>
+        <circle cx="273" cy="66" r="5" fill="none" stroke="#e08a55" stroke-width="3"/>
+        <!-- chest -->
+        <rect x="80" y="140" width="240" height="110" rx="10" fill="url(#g)"/>
+        <rect x="80" y="140" width="240" height="22" fill="#1d9a8a"/>
+        <rect x="80" y="228" width="240" height="22" rx="0" fill="#b8332b" opacity=".85"/>
+        <rect x="80" y="246" width="240" height="6" fill="#7a5408" opacity=".5"/>
+        <!-- ankh -->
+        <ellipse cx="200" cy="182" rx="11" ry="14" fill="none" stroke="#1f4fa8" stroke-width="6"/>
+        <path d="M200 196 V222 M184 200 H216" stroke="#1f4fa8" stroke-width="6" stroke-linecap="round"/>
+        <!-- eye of horus style marks -->
+        <path d="M110 190 Q125 178 140 190 Q125 200 110 190Z M260 190 Q275 178 290 190 Q275 200 260 190Z" fill="#2a1c08"/>
+        <circle cx="125" cy="190" r="4" fill="#f6cd52"/><circle cx="275" cy="190" r="4" fill="#f6cd52"/>
+        <path d="M125 197 v14 M275 197 v14" stroke="#2a1c08" stroke-width="3"/>
+      </g>
+      <ellipse cx="200" cy="270" rx="140" ry="10" fill="#000" opacity=".25"/>
+    </svg>
+  </div>
+</header>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:3px solid var(--gold)}
+.nav .scroll{display:flex;gap:8px;padding:10px max(5vw,16px);max-width:1100px;margin:0 auto}
+.nav a{text-decoration:none;color:#fff;font-weight:800;font-size:14px;padding:8px 14px;border-radius:999px;min-height:40px;display:flex;align-items:center}
+.nav a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media(max-width:900px){.nav{position:static}}
+</style>
+<nav class="nav" aria-label="Sections"><div class="scroll">
+  <a href="#intro" style="background:var(--lapis)">1 Introduce</a>
+  <a href="#problem" style="background:var(--red)">2 Problem</a>
+  <a href="#benefits" style="background:var(--turq)">3 Benefits</a>
+  <a href="#advertise" style="background:var(--copper)">4 Advertise</a>
+  <a href="#close" style="background:#9b7210">5 Closing</a>
+  <a href="#order" style="background:#2a1c08">Buy now!</a>
+</div></nav>
+
+<style>
+.sec{max-width:1000px;margin:0 auto;padding:28px max(5vw,16px) 0}
+.card{background:var(--paper);border-radius:16px;overflow:hidden;box-shadow:0 6px 0 rgba(0,0,0,.12)}
+.card .top{color:#fff;padding:18px 22px;display:flex;gap:14px;align-items:center}
+.num{flex:none;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.2);border:3px solid #fff;display:grid;place-items:center;font-family:Cinzel,serif;font-size:22px;font-weight:700}
+.card h2{font-size:clamp(24px,3.4vw,32px)}
+.card .top p{margin:2px 0 0;font-size:14px;opacity:.9}
+.body{padding:20px 22px 24px}
+.body p{margin:0 0 14px;max-width:70ch}
+.say{border-left:6px solid var(--c);padding:4px 0 4px 16px;margin:0 0 16px}
+.big{font-weight:800;color:var(--c)}
+.tag{display:inline-block;background:var(--c);color:#fff;font-size:13px;font-weight:800;padding:3px 10px;border-radius:6px;margin-bottom:6px}
+.note{font-size:14px;color:var(--soft);font-style:italic}
+.tip{background:color-mix(in srgb,var(--c) 14%,transparent);border-radius:10px;padding:12px 16px;font-size:15px;margin-top:6px}
+.tip b{color:var(--c)}
+ul.chips{list-style:none;padding:0;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px}
+ul.chips li{border:2px solid var(--c);border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
+.price{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:6px 0 16px}
+.old{font-size:22px;text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:3px;color:var(--soft);font-weight:800}
+.new{font-family:Cinzel,serif;font-size:clamp(28px,5vw,40px);font-weight:700;color:var(--c)}
+</style>
+
+<section class="sec" id="intro"><div class="card" style="--c:var(--lapis)">
+  <div class="top" style="background:var(--lapis)"><span class="num">1</span><div><h2>Introduce Your Invention</h2><p>Name · what it does · when Egyptians used it</p></div></div>
+  <div class="body">
+    <p class="note">Draft for your group to change: you haven't written this section yet.</p>
+    <div class="say">
+      <p>Hello, Egypt, and welcome to Nile Shopping Network! Tonight we have something that could save your life. Introducing... <span class="big">the Lifesaver's Toolkit!</span></p>
+      <p>Inside this golden chest are a healer's most important tools, all made of shining <b>copper</b>: a sharp knife for cleaning wounds, tweezers for pulling out splinters, a probe for checking how deep a wound goes, and a needle for stitching cuts closed.</p>
+      <p>Egyptian healers used copper tools like these for thousands of years. They wrote down how to treat injuries in medical scrolls like the <b>Edwin Smith Papyrus</b>, one of the oldest surgery guides in the world!</p>
+    </div>
+    <div class="tip"><b>Prop moment:</b> open the toolbox and hold up each tool as you name it.</div>
+  </div>
+</div></section>
+
+<section class="sec" id="problem"><div class="card" style="--c:var(--red)">
+  <div class="top" style="background:var(--red)"><span class="num">2</span><div><h2>Explain the Problem</h2><p>The struggle · life before</p></div></div>
+  <div class="body">
+    <div class="say">
+      <p>Picture this, Egypt: you're a farmer harvesting wheat along the Nile. Your flint sickle slips and slices deep into your leg. <span class="big">What happens next?</span></p>
+      <p>Before the Lifesaver's Toolkit, healers did their best with what they had: sharp flint and obsidian blades, wooden splints, linen bandages, plant remedies, and prayers to the gods. Flint is sharp, but it chips and snaps, and you can't shape it into tweezers, probes, or hooks. So a healer couldn't reach in to pull out a splinter of stone, clean a deep wound properly, or hold it closed to stitch it.</p>
+      <p>The result? Small wounds turned into infections, and infections turned deadly. In a land full of farmers, builders hauling giant stone blocks, and soldiers marching off to battle, injuries happened every single day. <span class="big">Egypt needed better tools, and it needed them NOW!</span></p>
+    </div>
+    <div class="tip"><b>Acting idea:</b> one group member plays the injured farmer with a red marker "wound."</div>
+  </div>
+</div></section>
+
+<section class="sec" id="benefits"><div class="card" style="--c:var(--turq)">
+  <div class="top" style="background:var(--turq)"><span class="num">3</span><div><h2>Sell the Benefits</h2><p>Life-changing impact · who it's for · why it matters</p></div></div>
+  <div class="body">
+    <ul class="chips"><li>Soldiers</li><li>Farmers</li><li>Builders</li><li>Scribes</li><li>Even the pharaoh!</li></ul>
+    <div class="say">
+      <p>With the Lifesaver's Toolkit, <span class="big">a deep cut doesn't have to be a death sentence!</span> Copper tweezers pull out splinters and arrowheads. Copper knives clean the wound. A copper needle stitches it shut, and linen and honey keep it clean while it heals. That means fewer infections, faster recovery, and longer lives for all Egyptians!</p>
+      <p>And who needs it most? <b>Egypt's soldiers!</b> Arrows, spears, and swords cause terrible wounds. With this toolkit, an army healer can treat wounded soldiers and get them back home to their families.</p>
+      <p>Why is it one of Egypt's greatest inventions? Egyptian healers wrote down how to use tools like these in the <b>Edwin Smith Papyrus</b>, one of the oldest surgery guides in the world. It teaches healers to examine the patient, decide what's wrong, and then treat it. That's the same idea doctors still use today. Egyptian medicine was so famous that other kingdoms sent for Egyptian doctors!</p>
+    </div>
+    <div class="tip"><b>Fine-print joke (optional):</b> "*Results may vary. Not responsible for crocodile bites."</div>
+  </div>
+</div></section>
+
+<section class="sec" id="advertise"><div class="card" style="--c:var(--copper)">
+  <div class="top" style="background:var(--copper)"><span class="num">4</span><div><h2>Advertise Your Product</h2><p>Slogan · why buy now · special deal</p></div></div>
+  <div class="body">
+    <span class="tag">Slogan</span>
+    <p class="big" style="font-size:22px;font-family:Cinzel,serif">"Don't let a cut cut your life short!"</p>
+    <div class="say">
+      <p>Why buy now? Because injuries don't wait! The flood season is coming, the harvest is coming, and the pharaoh's next building project is coming. Every day without this toolkit is a day you're taking a risk. Don't wait until it's too late. <b>Order today!</b></p>
+      <div class="price"><span class="old">20 deben</span><span class="new">Only 10 deben!</span></div>
+      <p>Normally, a full copper toolkit would cost you 20 deben of copper. But call in the next ten minutes, and it's yours for just 10 deben! Don't have copper? No problem! We also accept grain, linen, or a healthy goat!</p>
+      <p><span class="big">But wait, there's more!</span> Order now and we'll throw in a FREE jar of golden Nile honey for treating wounds, AND a roll of fine linen bandages, absolutely free! That's a 40-deben value for only 10!</p>
+      <p>Scribes are standing by! Operators are carving your orders into clay right now. Supplies are limited. <b>Only 100 kits left in all of Memphis!</b></p>
+    </div>
+    <div class="tip"><b>History fact:</b> Egyptians didn't use coins. They valued goods in <b>deben</b>, a set weight of copper, and often traded grain or animals.</div>
+  </div>
+</div></section>
+
+<section class="sec" id="close"><div class="card" style="--c:#9b7210">
+  <div class="top" style="background:linear-gradient(90deg,#9b7210,var(--gold))"><span class="num">5</span><div><h2>Convince Your Audience</h2><p>Strong closing · call to action</p></div></div>
+  <div class="body">
+    <div class="say">
+      <p>Egypt, think back to how it used to be. A tiny splinter, a slip of a flint blade, a wound from battle, and then infection, pain, and fear. Healers did their best, but without the right tools, too many Egyptians never came home.</p>
+      <p>But that was <b>then</b>. This is <b>now</b>! With copper knives, tweezers, probes, and needles, plus FREE honey and linen, the Lifesaver's Toolkit puts the power of healing right in your hands. Farmers, builders, soldiers, scribes, even the pharaoh himself: everyone deserves to live a long, healthy life.</p>
+      <p>So don't wait for the next accident. Grab your deben, your grain, or your goat, and <b>order now!</b> Because remember, Egypt...</p>
+    </div>
+    <div class="tip"><b>Ending:</b> open the toolbox toward the audience, everyone points at it, then freeze for two seconds before you bow.</div>
+  </div>
+</div></section>
+
+<style>
+.shop{max-width:1000px;margin:0 auto;padding:36px max(5vw,16px) 0}
+.shop .card{border:4px solid var(--gold)}
+.shop .top{background:repeating-linear-gradient(135deg,var(--lapis) 0 22px,#1a438f 22px 44px)}
+.left{font-weight:800;color:var(--red);margin:0 0 14px}
+.lbl{font-weight:800;margin:14px 0 8px}
+.pays{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.pay{font:inherit;text-align:left;min-height:64px;padding:12px 14px;border-radius:12px;border:3px solid color-mix(in srgb,var(--ink) 25%,transparent);background:transparent;color:var(--ink);cursor:pointer}
+.pay b{display:block;font-size:17px}.pay span{font-size:14px;color:var(--soft)}
+.pay[aria-pressed=true]{border-color:var(--lapis);background:color-mix(in srgb,var(--lapis) 14%,transparent)}
+.qty{display:flex;align-items:center;gap:12px}
+.qty button{font:inherit;font-size:24px;font-weight:800;width:48px;height:48px;border-radius:50%;border:0;background:var(--lapis);color:#fff;cursor:pointer}
+.qty output{font-family:Cinzel,serif;font-size:28px;font-weight:700;min-width:2ch;text-align:center}
+.bonus{margin:14px 0 0;padding:12px 16px;border-radius:10px;background:color-mix(in srgb,var(--gold) 22%,transparent);font-weight:700}
+.total{font-family:Cinzel,serif;font-size:clamp(22px,4vw,30px);font-weight:700;margin:18px 0 12px;color:var(--lapis)}
+:root[data-theme=dark] .total{color:#8fb4ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .total{color:#8fb4ff}}
+.buy{font:inherit;font-family:Cinzel,serif;font-size:22px;font-weight:700;width:100%;min-height:60px;border:0;border-radius:14px;background:var(--red);color:#fff;cursor:pointer;box-shadow:0 5px 0 #7d1f19;transition:transform .1s}
+.buy:active{transform:translateY(4px);box-shadow:0 1px 0 #7d1f19}
+.pay:focus-visible,.qty button:focus-visible,.buy:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.nm{font:inherit;font-size:17px;width:100%;max-width:420px;min-height:48px;padding:10px 14px;border-radius:12px;border:3px solid color-mix(in srgb,var(--ink) 25%,transparent);background:var(--bg);color:var(--ink)}
+.nm:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-color:var(--lapis)}
+.err{color:var(--red);font-weight:800;margin:6px 0 0;min-height:1.2em}
+.done{display:none;text-align:center;padding:10px 0 4px}
+.done.on{display:block}
+.done h3{font-size:clamp(24px,4vw,34px);color:var(--turq);margin:8px 0}
+.done .scrollbox{margin:14px auto;max-width:440px;background:#f3e0a8;color:#2a1c08;border-radius:8px;padding:16px 20px;text-align:left;box-shadow:inset 0 0 0 3px #c9a24e}
+.again{font:inherit;font-weight:800;margin-top:8px;min-height:44px;padding:0 18px;border-radius:10px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+</style>
+<section class="shop" id="order"><div class="card">
+  <div class="top"><span class="num">$</span><div><h2>Order Your Toolkit!</h2><p>Just for fun: nothing is really sold and no real money is used</p></div></div>
+  <div class="body">
+    <div id="form">
+      <p class="left">Hurry! Only <span id="left">100</span> kits left in all of Memphis!</p>
+      <label class="lbl" for="nm" style="display:block">1. What's your name?</label>
+      <input id="nm" class="nm" type="text" maxlength="40" autocomplete="off" placeholder="Type your name">
+      <p class="err" id="err" aria-live="polite"></p>
+      <p class="lbl">2. Choose how to pay</p>
+      <div class="pays" id="pays"></div>
+      <p class="lbl">3. How many toolkits?</p>
+      <div class="qty"><button type="button" id="minus" aria-label="One fewer">−</button><output id="q">1</output><button type="button" id="plus" aria-label="One more">+</button></div>
+      <p class="bonus">FREE with every toolkit: a jar of golden Nile honey and a roll of linen bandages!</p>
+      <p class="total" id="total"></p>
+      <button type="button" class="buy" id="buy">BUY NOW!</button>
+    </div>
+    <div class="done" id="done" aria-live="polite">
+      <h3 id="thanks">Order received!</h3>
+      <p>A scribe is carving your order into clay right now.</p>
+      <div class="scrollbox" id="slip"></div>
+      <p>Don't let a cut cut your life short!</p>
+      <button type="button" class="again" id="again">Buy another</button>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.finale{margin-top:36px;background:var(--lapis);color:#fff;text-align:center}
+.finale .all{display:inline-block;background:var(--red);font-weight:800;font-size:14px;padding:4px 12px;border-radius:6px;margin-bottom:12px}
+.finale h2{font-family:"Cinzel Decorative",Cinzel,serif;color:var(--gold);font-size:clamp(28px,5vw,48px)}
+</style>
+<footer class="band finale">
+  <span class="all">ALL TOGETHER</span>
+  <h2>"Don't let a cut cut your life short!"</h2>
+</footer>
+
+<script>
+{
+  const pays=[
+    {id:'deben',name:'Copper deben',each:10,unit:'deben of copper'},
+    {id:'grain',name:'Sacks of grain',each:30,unit:'sacks of grain'},
+    {id:'linen',name:'Bolts of linen',each:4,unit:'bolts of linen'},
+    {id:'goat',name:'Healthy goats',each:1,unit:'healthy goat(s)'}
+  ];
+  let pick='deben',q=1,left=100;
+  const $=id=>document.getElementById(id);
+  const box=$('pays');
+  box.innerHTML=pays.map(p=>`<button type="button" class="pay" data-id="${p.id}" aria-pressed="${p.id===pick}"><b>${p.name}</b><span>${p.each} ${p.unit} per kit</span></button>`).join('');
+  const draw=()=>{
+    const p=pays.find(x=>x.id===pick);
+    for(const b of box.querySelectorAll('.pay'))b.setAttribute('aria-pressed',b.dataset.id===pick);
+    $('q').textContent=q;
+    $('total').textContent=`Total: ${p.each*q} ${p.unit}`;
+    $('left').textContent=left;
+  };
+  box.addEventListener('click',e=>{const b=e.target.closest('.pay');if(b){pick=b.dataset.id;draw();}});
+  $('minus').addEventListener('click',()=>{if(q>1){q--;draw();}});
+  $('plus').addEventListener('click',()=>{if(q<Math.min(10,left)){q++;draw();}});
+  const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  $('nm').addEventListener('input',()=>{$('err').textContent='';});
+  $('buy').addEventListener('click',()=>{
+    const name=$('nm').value.trim();
+    if(!name){$('err').textContent='Please type your name first!';$('nm').focus();return;}
+    $('thanks').textContent=`Order received, ${name}!`;
+    const p=pays.find(x=>x.id===pick);
+    left=Math.max(1,left-q);
+    $('slip').innerHTML=`<b>Order scroll</b><br>Customer: ${esc(name)}<br>${q} Lifesaver's Toolkit${q>1?'s':''}<br>Paid with: ${p.each*q} ${p.unit}<br>Bonus: ${q} honey jar${q>1?'s':''} + ${q} linen roll${q>1?'s':''}<br>Delivery: by boat, up the Nile`;
+    $('form').style.display='none';$('done').classList.add('on');draw();
+  });
+  $('again').addEventListener('click',()=>{q=1;$('nm').value='';$('done').classList.remove('on');$('form').style.display='';draw();});
+  draw();
+}
+</script>
+</body>
+</html>
